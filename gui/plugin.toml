@@ -1,0 +1,17 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "clone"
+name = "Clone"
+version = "0.1.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Suggests your next prompt in the empty prompt box, from your Clone account"
+os = ["macos", "windows", "linux"]
+capabilities = ["server-rpc"]
+
+[[stores]]
+name = "enabled"
+scope = "global"
+
+[[stores]]
+name = "told"
+scope = "global"

@@ -1,0 +1,15 @@
+{
+  "accept": "Use Clone's suggestion",
+  "connect": "Connect",
+  "connect.failed": "Clone could not open the sign-in page",
+  "settings.description": "Clone suggests your next prompt when OpenCode finishes a turn.",
+  "account.title": "Clone account",
+  "account.connected": "Connected. Each suggestion uses your own Clone usage. To disconnect, run /connect and choose Clone.",
+  "account.disconnected": "Not connected. Nothing is sent to Clone until you connect.",
+  "enabled.title": "Suggest my next prompt",
+  "enabled.description": "Sends your recent prompts and OpenCode's answers to Clone after each turn. Tool output, reasoning and attached files are never sent.",
+  "signed_out.title": "Connect Clone",
+  "signed_out.description": "Sign in to see a suggestion for your next prompt in the prompt box.",
+  "quota_exceeded.title": "Clone suggestions are paused",
+  "quota_exceeded.description": "You have used this week's Clones."
+}

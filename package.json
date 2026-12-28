@@ -1,0 +1,42 @@
+{
+  "name": "opencode-clone",
+  "version": "0.1.0",
+  "description": "Clone's next-prompt suggestions in the OpenCode Desktop prompt box.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "clone",
+    "prompt-prediction"
+  ],
+  "homepage": "https://clone.is/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cloneisyou/clone-opencode-plugin.git"
+  },
+  "license": "MIT",
+  "author": "Clone",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui"
+  ],
+  "scripts": {
+    "check": "npm run typecheck && npm test",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json && tsc -p gui/tsconfig.json"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.2",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

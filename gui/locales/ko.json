@@ -1,0 +1,15 @@
+{
+  "accept": "Clone 제안 쓰기",
+  "connect": "연결",
+  "connect.failed": "Clone 로그인 창을 열지 못했습니다",
+  "settings.description": "OpenCode가 답을 마치면 Clone이 다음 프롬프트를 제안합니다.",
+  "account.title": "Clone 계정",
+  "account.connected": "연결됨. 제안마다 내 Clone 사용량을 씁니다. 끊으려면 /connect에서 Clone을 고르세요.",
+  "account.disconnected": "연결되지 않음. 연결하기 전에는 Clone에 아무것도 보내지 않습니다.",
+  "enabled.title": "다음 프롬프트 제안",
+  "enabled.description": "답이 끝날 때마다 최근 프롬프트와 OpenCode의 답을 Clone에 보냅니다. 도구 출력, 추론, 첨부 파일은 보내지 않습니다.",
+  "signed_out.title": "Clone을 연결하세요",
+  "signed_out.description": "로그인하면 입력창에 다음 프롬프트 제안이 나타납니다.",
+  "quota_exceeded.title": "Clone 제안을 잠시 멈췄습니다",
+  "quota_exceeded.description": "이번 주 Clones를 모두 썼습니다."
+}
