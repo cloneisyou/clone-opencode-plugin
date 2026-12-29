@@ -7,7 +7,7 @@
   "account.connected": "연결됨. 제안마다 내 Clone 사용량을 씁니다. 끊으려면 /connect에서 Clone을 고르세요.",
   "account.disconnected": "연결되지 않음. 연결하기 전에는 Clone에 아무것도 보내지 않습니다.",
   "enabled.title": "다음 프롬프트 제안",
-  "enabled.description": "답이 끝날 때마다 최근 프롬프트와 OpenCode의 답을 Clone에 보냅니다. 도구 출력, 추론, 첨부 파일은 보내지 않습니다.",
+  "enabled.description": "최근 대화를 Clone과 공유해 다음 프롬프트를 제안받습니다. 제안을 썼는지, 대신 무엇을 보냈는지는 내 Clone이 나를 배우는 데만 쓰입니다. 도구 출력, 추론, 첨부 파일은 보내지 않습니다.",
   "signed_out.title": "Clone을 연결하세요",
   "signed_out.description": "로그인하면 입력창에 다음 프롬프트 제안이 나타납니다.",
   "quota_exceeded.title": "Clone 제안을 잠시 멈췄습니다",

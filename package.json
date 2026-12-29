@@ -1,6 +1,6 @@
 {
   "name": "opencode-clone",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Clone's next-prompt suggestions in the OpenCode Desktop prompt box.",
   "keywords": [
     "opencode",
