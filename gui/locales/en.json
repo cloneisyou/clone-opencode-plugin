@@ -7,7 +7,7 @@
   "account.connected": "Connected. Each suggestion uses your own Clone usage. To disconnect, run /connect and choose Clone.",
   "account.disconnected": "Not connected. Nothing is sent to Clone until you connect.",
   "enabled.title": "Suggest my next prompt",
-  "enabled.description": "Sends your recent prompts and OpenCode's answers to Clone after each turn. Tool output, reasoning and attached files are never sent.",
+  "enabled.description": "Shares your recent conversation with Clone to suggest your next prompt. Whether you use a suggestion, and what you send instead, only teaches your own Clone. Tool output, reasoning and attached files are never sent.",
   "signed_out.title": "Connect Clone",
   "signed_out.description": "Sign in to see a suggestion for your next prompt in the prompt box.",
   "quota_exceeded.title": "Clone suggestions are paused",
